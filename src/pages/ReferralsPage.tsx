@@ -95,6 +95,13 @@ const REFERRALS: Referral[] = [
     testimonial: "My Jupiter Prep tutor was exceptional when it came to SAT tutoring. In just two months, my math score went from a 650 to a 750. Their methodology of practicing difficult problems made the actual SAT feel easy. 10/10 results, and I would recommend Jupiter Prep to any student trying to achieve their target score.",
     image_path: '/images/tutors/niko.jpeg',
   },
+  {
+    id: '13',
+    student_name: 'JP Klotz',
+    tag: 'Jupiter SAT',
+    testimonial: "Jupiter Prep's sessions helped me improve my score by 100 points while also building my confidence in the areas where I struggled most. The targeted strategies, practice, and feedback helped me identify my weaknesses, improve my approach to each section, and feel much more prepared going into the test.",
+    image_path: '/images/tutors/jp.png',
+  },
 ];
 
 function FadeSection({ children, delay = 0, className = '' }: { children: React.ReactNode; delay?: number; className?: string }) {
